@@ -1,0 +1,80 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Leila Reis | Confeitaria com Amor · Foz do Iguaçu</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Yeseva+One&family=Mulish:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css"><style>
+:root{--cer:#b3202f;--rosa:#f4cbd2;--cre:#fff7ef;--tin:#2c1318;--m:20px}
+*{box-sizing:border-box;margin:0}html,body{overflow-x:clip}html{scroll-behavior:smooth}
+body{font:400 17px/1.55 Mulish,sans-serif;background:var(--cre);color:var(--tin);padding-bottom:0}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:'Yeseva One',serif;font-weight:400;line-height:1.08}
+.w{padding:64px var(--m)}
+.btn{display:inline-block;background:var(--cer);color:#fff;font-weight:800;text-decoration:none;padding:16px 26px;border-radius:4px;letter-spacing:.02em}
+.btn.l{background:var(--cre);color:var(--cer)}
+.mini{display:inline-block;margin-top:12px;color:var(--cer);font-weight:800;text-decoration:none;border-bottom:2px solid var(--cer);padding:4px 0}
+.lab{font-weight:800;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--cer);margin-bottom:14px}
+.top{display:grid;grid-template-columns:minmax(0,1fr);background:var(--rosa)}
+.top .ph{position:relative;min-height:56vh}.top .ph img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+.top .tx{padding:40px var(--m) 48px;background:var(--rosa)}
+.top h1{font-size:clamp(38px,11vw,64px);color:var(--cer);margin-bottom:16px}
+.top p{margin-bottom:24px;max-width:34ch}
+.nota{background:var(--cer);color:#fff;text-align:center;padding:22px var(--m);font-weight:800;letter-spacing:.04em}
+.nota b{font-family:'Yeseva One';font-size:30px;font-weight:400;margin-right:8px}
+.vit h2,.gal h2,.oc h2,.dep h2,.ped h2,.faq h2,.loja h2{font-size:clamp(30px,8vw,46px);margin-bottom:28px}
+.its{display:grid;grid-template-columns:minmax(0,1fr);gap:40px}
+.it .pic img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.it .tx{padding-top:16px}.it h3{font-size:26px;margin-bottom:6px}
+.frase{background:var(--tin);color:var(--cre);text-align:center;padding:80px var(--m)}
+.frase p{font-family:'Yeseva One';font-size:clamp(28px,7.4vw,44px);line-height:1.2;max-width:20ch;margin:0 auto}
+.oc{background:var(--rosa)}.oc ul{list-style:none;padding:0}
+.oc li{padding:20px 0;border-top:2px solid var(--cer);font-size:19px}.oc li b{display:block;font-family:'Yeseva One';font-weight:400;font-size:24px;color:var(--cer)}
+.gal .gr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.gal .g img{width:100%;aspect-ratio:1;object-fit:cover}.gal .g0,.gal .g5{grid-column:1/-1}.gal .g0 img,.gal .g5 img{aspect-ratio:4/3}
+.dep{background:var(--cer);color:#fff}.dep .lab{color:var(--rosa)}
+blockquote{padding:28px 0;border-top:1px solid rgba(255,255,255,.4)}blockquote p{font-size:19px;margin-bottom:12px}cite{font-style:normal;font-weight:800;font-size:14px;color:var(--rosa)}
+.ped{background:var(--cre)}
+form{background:#fff;padding:24px;border:2px solid var(--tin)}
+fieldset{border:0;padding:0;display:grid;gap:10px;margin-bottom:20px}legend{font-weight:800;margin-bottom:12px}
+label:has(input[type=checkbox]){display:flex;align-items:center;padding:12px 16px;border:2px solid var(--rosa);border-radius:4px}
+label:has(input[type=checkbox]:checked){background:var(--cer);border-color:var(--cer);color:#fff}
+label:has(:focus-visible){outline:3px solid var(--tin);outline-offset:2px}
+form>label{display:block;font-weight:800;margin-bottom:8px}
+input[type=text]{border:2px solid var(--tin);padding:12px;border-radius:4px;font:inherit;margin-bottom:16px}
+[data-msg]{background:var(--cre);padding:14px;margin-bottom:18px;font-size:15px}
+.faq details{border-top:2px solid var(--tin);padding:6px 0}.faq details:last-child{border-bottom:2px solid var(--tin)}
+summary{font-weight:800}details p{padding:4px 0 16px}
+.loja{background:var(--tin);color:var(--cre)}.loja .lab{color:var(--rosa)}
+.loja address{font-style:normal;margin-bottom:24px;font-size:19px}
+.hor div{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-top:1px solid rgba(255,255,255,.3)}
+.loja .btn{margin-top:28px}
+footer{background:var(--tin);color:#cdbfc1;text-align:center;font-size:14px;padding:0 var(--m) 110px}
+.fx{position:fixed;left:var(--m);right:var(--m);bottom:14px;text-align:center;transform:translateY(170%);transition:transform .3s;z-index:9;box-shadow:0 6px 20px rgba(0,0,0,.25)}.fx.on{transform:none}
+@media(min-width:900px){.top{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);min-height:100vh;align-items:stretch}.top .ph{min-height:0}.top .tx{align-self:center;padding:60px}
+.its{grid-template-columns:repeat(3,minmax(0,1fr))}.w{padding:96px max(40px,calc(50vw - 600px))}.gal .gr{grid-template-columns:repeat(3,minmax(0,1fr))}.gal .g0,.gal .g5{grid-column:auto}.gal .g0 img,.gal .g5 img{aspect-ratio:1}.fx{display:none}}
+</style></head><body>
+<section class="top"><div class="ph"><img src="img/f1.jpg" alt="Bolo rosa de aniversário com cerejas e laços vermelhos"></div>
+<div class="tx"><p class="lab" data-abre="0">Confeitaria · Foz do Iguaçu</p><h1 data-abre="1">Leila Reis, Confeitaria com Amor</h1><p data-abre="2">Bolos feitos sob encomenda para o aniversário que não pode passar em branco.</p>
+<div data-abre="3" data-cta-topo><a data-btn class="btn" href="https://wa.me/5545999950820?text=Oi%2C%20Leila%21%20Vim%20pelo%20site%20e%20quero%20fazer%20uma%20encomenda." target="_blank" rel="noopener">Encomendar pelo WhatsApp</a></div></div></section>
+<div class="nota"><b>5,0</b> nota no Google · 232 avaliações</div>
+<section class="w vit"><p class="lab">A vitrine</p><h2>Escolha o seu bolo</h2><div class="its"><article class="it" data-entra="foto"><div class="pic"><img src="img/f1.jpg" alt="Bolo de aniversário" loading="lazy"></div><div class="tx"><h3>Bolo de aniversário</h3><p>Rosa com cerejas e laços, escrito com o nome de quem faz aniversário.</p><a data-btn class="mini" href="https://wa.me/5545999950820?text=Oi%2C%20Leila%21%20Vim%20pelo%20site%20e%20quero%20um%20bolo%20de%20anivers%C3%A1rio%20decorado." target="_blank" rel="noopener">Pedir este</a></div></article><article class="it" data-entra="foto"><div class="pic"><img src="img/f2.jpg" alt="Bolo de flores" loading="lazy"></div><div class="tx"><h3>Bolo de flores</h3><p>Flores de confeitar pintadas uma a uma, para o aniversário que pede delicadeza.</p><a data-btn class="mini" href="https://wa.me/5545999950820?text=Oi%2C%20Leila%21%20Vim%20pelo%20site%20e%20quero%20um%20bolo%20de%20flores." target="_blank" rel="noopener">Pedir este</a></div></article><article class="it" data-entra="foto"><div class="pic"><img src="img/f3.jpg" alt="Bolo de chantilly e morango" loading="lazy"></div><div class="tx"><h3>Bolo de chantilly e morango</h3><p>Chantilly em rosetas e morangos frescos por cima, para a mesa da festa.</p><a data-btn class="mini" href="https://wa.me/5545999950820?text=Oi%2C%20Leila%21%20Vim%20pelo%20site%20e%20quero%20um%20bolo%20de%20chantilly%20e%20morango." target="_blank" rel="noopener">Pedir este</a></div></article><article class="it" data-entra="foto"><div class="pic"><img src="img/f0.jpg" alt="Bolo com morangos" loading="lazy"></div><div class="tx"><h3>Bolo com morangos</h3><p>Camadas de massa fofinha e creme, com morangos por dentro e por cima.</p><a data-btn class="mini" href="https://wa.me/5545999950820?text=Oi%2C%20Leila%21%20Vim%20pelo%20site%20e%20quero%20o%20bolo%20de%20camadas%20com%20morangos." target="_blank" rel="noopener">Pedir este</a></div></article><article class="it" data-entra="foto"><div class="pic"><img src="img/f4.jpg" alt="Bentô cake" loading="lazy"></div><div class="tx"><h3>Bentô cake</h3><p>O bolinho na caixa, com a frase que você escolher. Bom para presentear.</p><a data-btn class="mini" href="https://wa.me/5545999950820?text=Oi%2C%20Leila%21%20Vim%20pelo%20site%20e%20quero%20um%20bent%C3%B4%20cake." target="_blank" rel="noopener">Pedir este</a></div></article><article class="it" data-entra="foto"><div class="pic"><img src="img/f5.jpg" alt="Mini bolo com recado" loading="lazy"></div><div class="tx"><h3>Mini bolo com recado</h3><p>Pequeno, com desenho e frase, para brincar com quem faz aniversário.</p><a data-btn class="mini" href="https://wa.me/5545999950820?text=Oi%2C%20Leila%21%20Vim%20pelo%20site%20e%20quero%20um%20mini%20bolo%20com%20recado." target="_blank" rel="noopener">Pedir este</a></div></article></div></section>
+<section class="frase"><p data-palavras>Cada bolo é feito do jeito que você imaginou a festa.</p></section>
+<section class="w oc"><p class="lab">Para quando</p><h2>Bolo para cada ocasião</h2><ul>
+<li><b>Aniversário de filha</b>Uma cliente veio de Maringá só para comemorar e recebeu o bolo no dia combinado.</li>
+<li><b>Aniversário em família</b>Do bolo da mãe com tema da novela preferida ao do marido em viagem.</li>
+<li><b>Presente de empresa</b>Um colaborador recebeu o bolo na empresa e amou.</li>
+<li><b>Um mimo para si</b>Bentô cake com a frase que só você entende.</li></ul></section>
+<section class="w gal"><p class="lab">De perto</p><h2>Os detalhes</h2><div class="gr"><div class="g g0"><img src="img/f1b.jpg" alt="Bolo da Leila Reis" loading="lazy"></div><div class="g g1"><img src="img/f3b.jpg" alt="Bolo da Leila Reis" loading="lazy"></div><div class="g g2"><img src="img/f2b.jpg" alt="Bolo da Leila Reis" loading="lazy"></div><div class="g g3"><img src="img/f4b.jpg" alt="Bolo da Leila Reis" loading="lazy"></div><div class="g g4"><img src="img/f0b.jpg" alt="Bolo da Leila Reis" loading="lazy"></div><div class="g g5"><img src="img/f5b.jpg" alt="Bolo da Leila Reis" loading="lazy"></div></div></section>
+<section class="w dep"><p class="lab">Quem deu 5 estrelas</p><h2>Quem já pediu conta</h2><blockquote data-entra="sobe"><p>“Sou de Maringá e vim para comemorar o aniversário da minha filha, a Leila nos atendeu por WhatsApp com muita atenção e nos entregou o bolo no horário e dia combinado, nos surpreendendo com a qualidade e beleza, o bolo delicioso e ficou idêntico a decoração de inspiração e minha filha ficou encantada!”</p><cite>Stefany Z., no Google · 5 estrelas</cite></blockquote><blockquote data-entra="sobe"><p>“o melhor bolo de Foz do Iguaçu! Massa fofinha, o recheio é uma delícia também, e o atendimento da Leila é excelente!! O melhor bolo que já comi 😍😍😍”</p><cite>Fernanda S., no Google · 5 estrelas</cite></blockquote><blockquote data-entra="sobe"><p>“Leila me atendeu prontamente no whatsapp, tirou todas as minhas dúvidas e fez um bolo incrível no modelo que eu precisava. O colaborador da empresa que recebeu o bolo amou!”</p><cite>André F., no Google · 5 estrelas</cite></blockquote></section>
+<section class="w ped" id="pedido"><p class="lab">Monte o pedido</p><h2>Diga o que você quer</h2>
+<form data-pedido="5545999950820" data-oi="Oi, Leila! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer uma encomenda" data-fim="Pode me passar os valores e a data disponível?">
+<fieldset><legend>O que vai na encomenda?</legend><label><input type="checkbox" value="bolo de aniversário" checked>bolo de aniversário</label><label><input type="checkbox" value="bolo de flores">bolo de flores</label><label><input type="checkbox" value="bolo de chantilly e morango">bolo de chantilly e morango</label><label><input type="checkbox" value="bolo com morangos">bolo com morangos</label><label><input type="checkbox" value="bentô cake">bentô cake</label><label><input type="checkbox" value="mini bolo com recado">mini bolo com recado</label></fieldset>
+<label for="det">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para quando e para quantas pessoas">
+<p data-msg aria-live="polite">Oi, Leila! Vim pelo site e quero fazer uma encomenda.</p>
+<a data-btn data-envia class="btn" href="https://wa.me/5545999950820" target="_blank" rel="noopener">Enviar no WhatsApp</a></form></section>
+<section class="w faq"><p class="lab">Dúvidas</p><h2>Antes de pedir</h2><details><summary>Como eu peço?</summary><p>Escolha os itens acima, mande a mensagem pelo WhatsApp e conte a data e a decoração que você imagina.</p></details><details><summary>Quanto custa?</summary><p>Os valores a Leila passa na conversa, de acordo com o tamanho e a decoração.</p></details><details><summary>Faz bolo com o desenho que eu quero?</summary><p>Clientes contam nas avaliações que o bolo ficou igual à inspiração que enviaram. Mande a sua pelo WhatsApp.</p></details><details><summary>Tem entrega?</summary><p>Pergunte no WhatsApp. Uma cliente conta que recebeu o bolo no hotel.</p></details><details><summary>Posso ir até aí?</summary><p>O endereço está logo abaixo, no bairro Panorama. Combine pelo WhatsApp antes.</p></details></section>
+<section class="w loja"><p class="lab">Como chegar</p><h2>Onde a Leila está</h2><address>R. Áureo Syng, 44<br>Panorama, Foz do Iguaçu - PR<br>CEP 85856-595</address><div class="hor"><div><span>Segunda a sábado</span><b>10:00 às 17:00</b></div><div><span>Domingo</span><b>Fechado</b></div></div>
+<a data-btn class="btn l" href="https://wa.me/5545999950820?text=Oi%2C%20Leila%21%20Vim%20pelo%20site%20e%20queria%20combinar%20uma%20retirada." target="_blank" rel="noopener">Combinar pelo WhatsApp</a></section>
+<footer><p>Leila Reis | Confeitaria com Amor · Foz do Iguaçu</p></footer>
+<a data-btn class="btn fx" id="fx" href="https://wa.me/5545999950820?text=Oi%2C%20Leila%21%20Vim%20pelo%20site%20e%20quero%20fazer%20uma%20encomenda." target="_blank" rel="noopener">Encomendar no WhatsApp</a>
+<script>addEventListener('scroll',()=>document.getElementById('fx').classList.toggle('on',scrollY>700),{passive:true})</script>
+<script src="kit.js" defer></script></body></html>
